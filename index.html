@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | E-commerce product page</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+
+  <body class="bg-[var(--White)]">
+    <header class="max-w-[1000px] mx-auto py-6 px-4">
+      <!-- nav-parent -->
+      <nav class="flex justify-between items-center">
+        <!-- nav-first child -->
+        <div class="flex gap-15">
+          <div class="flex items-center justify-center items-center gap-5">
+            <img src="./images/icon-menu.svg" alt="" class="md:hidden" />
+            <img src="./images/logo.svg" alt="logo" />
+          </div>
+          <div
+            class="flex flex-wrap space-x-4 hidden md:block text-[var(--Darkgrayishblue)]"
+          >
+            <a href="#">Collections</a>
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+        <!-- nav-second child -->
+        <div class="flex items-center gap-7">
+          <div>
+            <img
+              src="./images/icon-cart.svg"
+              alt="cart icon"
+              class="w-[20px] cursor-pointer"
+            />
+          </div>
+          <div>
+            <img
+              src="./images/image-avatar.png"
+              alt="image avatar"
+              class="w-[37px] cursor-pointer"
+            />
+          </div>
+        </div>
+      </nav>
+      <hr class="mt-6 text-[var(--Grayishblue)] hidden md:block" />
+    </header>
+    <!-- section start -->
+    <section class="max-w-[800px] mx-auto mt-3">
+      <!-- section content start -->
+      <div
+        class="flex flex-col lg:flex-row items-center mx-auto gap-0 md:gap-15"
+      >
+        <!-- content box one start from here -->
+        <div class="w-[100%] relative">
+          <div>
+            <img
+              src="./images/image-product-1.jpg"
+              alt=""
+              class="w-[100%] lg:rounded-[10px] cursor-pointer"
+            />
+          </div>
+          <div class="flex justify-between mt-4 w-[100%]">
+            <div class="hidden lg:block">
+              <img
+                src="./images/image-product-1-thumbnail.jpg"
+                class="w-[70px] rounded-[10px] cursor-pointer"
+              />
+            </div>
+            <div class="hidden lg:block">
+              <img
+                src="./images/image-product-2-thumbnail.jpg"
+                class="w-[70px] rounded-[10px] cursor-pointer"
+              />
+            </div>
+            <div class="hidden lg:block">
+              <img
+                src="./images/image-product-3-thumbnail.jpg"
+                class="w-[70px] rounded-[10px] cursor-pointer"
+              />
+            </div>
+            <div class="hidden lg:block">
+              <img
+                src="./images/image-product-4-thumbnail.jpg"
+                class="w-[70px] rounded-[10px] cursor-pointer"
+              />
+            </div>
+          </div>
+        </div>
+        <!-- Content box two starts from here -->
+        <div class="w-[100%] mx-auto py-6 md:py-auto px-4">
+          <div>
+            <div>
+              <h2
+                class="mb-3 text-[var(--Darkgrayishblue)] text-[14px] tracking-wide font-semibold uppercase"
+              >
+                Sneaker Company
+              </h2>
+              <h1 class="text-4xl md:text-3xl font-bold mb-6 md:mb-2">
+                Fall Limited Edition Sneakers
+              </h1>
+              <p class="text-[var(--Darkgrayishblue)] pt-5">
+                These low-profile sneakers are your perfect casual wear
+                companion. Featuring a durable rubber outer sole, they’ll
+                withstand everything the weather can offer.
+              </p>
+            </div>
+            <div class="flex justify-between md:flex-col mt-4">
+              <div class="flex items-center cursor-pointer gap-4">
+                <h1 class="text-2xl font-bold">$125.00</h1>
+                <span
+                  class="bg-[var(--Black)] font-bold text-[var(--White)] py-1 px-2 rounded-[5px]"
+                  >50%</span
+                >
+              </div>
+              <div>
+                <span
+                  class="line-through font-semibold text-[14px] text-[var(--Darkgrayishblue)]"
+                  >$250.00</span
+                >
+              </div>
+            </div>
+            <!-- minus and plus section and the add to cart section -->
+            <div
+              class="flex flex-col md:flex-row items-center mt-10 md:mt-6 gap-5"
+            >
+            <!-- first child -->
+              <div
+                class="flex items-center justify-between bg-[var(--Grayishblue)] p-4 rounded-[10px] w-full md:w-[70%]"
+              >
+                <img src="./images/icon-minus.svg" alt="" class="cursor-pointer"/>
+                <span class="font-bold">0</span>
+                <img src="./images/icon-plus.svg" alt=""class="cursor-pointer" />
+              </div>
+              <!-- second child -->
+              <div
+                class="flex items-center justify-center gap-5 p-4 shadow-[var(--boxshadow)] rounded-[10px] w-full bg-[var(--Orange)] cursor-pointer"
+              >
+                <img src="./images/icon-cart.svg" alt="" />
+                <span class="font-bold"
+                  >Add to cart</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
